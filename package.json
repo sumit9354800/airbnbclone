@@ -6,7 +6,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "tailwind": "npx @tailwindcss/cli -i ./public/input.css -o ./public/output.css --watch",
     "build": "npx @tailwindcss/cli -i ./public/input.css -o ./public/output.css --minify",
-    "start": "nodemon app.js & npm run tailwind"
+    "start": "nodemon app.js & npm run tailwind & npm run build"
   },
   "keywords": [],
   "author": "",
