@@ -39,7 +39,8 @@ app.use((req, res, next) => {
   // req.isLoggedIn = req.get('Cookie') ? req.get('Cookie').split('=')[1] === 'true' : 'false'
   next();
 })
-app.use(authRouter)
+app.use(authRouter) 
+
 app.use(storeRouter);
 app.use("/host", (req, res, next) => {
   if (!req.isLoggedIn) {
