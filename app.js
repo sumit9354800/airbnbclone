@@ -2,7 +2,7 @@ const path = require('path');
 const express = require('express');
 const session = require('express-session')
 const sessionMongoStore = require('connect-mongodb-session')(session)
-const DB_PATH = 'mongodb+srv://imxsammy:imxsammy@imxsammy.crvkpax.mongodb.net/airbnb?retryWrites=true&w=majority&appName=imxsammy'
+const DB_PATH = process.env.MONGO_URL
 
 const { storeRouter } = require('./router/storeRouter');
 const { hostRouter } = require('./router/hostRouter');
